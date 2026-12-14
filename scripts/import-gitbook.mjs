@@ -32,6 +32,22 @@ const mediumSources = [
 ];
 const manualSources = [
   {
+    "file": "web-security-nemesiis-cve-2026-142748-analysis.md",
+    "slug": "web-security-nemesiis-cve-2026-142748-analysis",
+    "title": "My Analysis of NemesIIS (CVE-2026-142748): IIS & ASP.NET RCE Chain",
+    "category": "Web Security",
+    "tags": [
+      "Web Security",
+      "IIS",
+      "ASP.NET",
+      "CVE",
+      "RCE"
+    ],
+    "cover": "./images/manual/nemesiis/01.png",
+    "generatedCover": "./images/manual/nemesiis/01.png",
+    "sourceUrl": "https://app.notion.com/p/4334a24dd795805f804eed41fd26ab2b"
+  },
+  {
     "file": "ctf-mulmusic-lumma-stealer.md",
     "slug": "ctf-mulmusic-lumma-stealer",
     "title": "Mal Music: Reversing a Lumma Stealer-Inspired Challenge",
