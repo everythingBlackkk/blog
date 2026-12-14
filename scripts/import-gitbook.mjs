@@ -43,8 +43,8 @@ const manualSources = [
       "CVE",
       "RCE"
     ],
-    "cover": "./images/manual/nemesiis/01.png",
-    "generatedCover": "./images/manual/nemesiis/01.png",
+    "cover": "./images/manual/nemesiis/cover.jpg",
+    "generatedCover": "./images/manual/nemesiis/cover.jpg",
     "sourceUrl": "https://app.notion.com/p/4334a24dd795805f804eed41fd26ab2b"
   },
   {
