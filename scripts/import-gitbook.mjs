@@ -32,6 +32,22 @@ const mediumSources = [
 ];
 const manualSources = [
   {
+    "file": "php-security-cve-2026-151113-apache-uaf.md",
+    "slug": "php-security-cve-2026-151113-apache-uaf",
+    "title": "Understanding CVE-2026-151113: How an Apache Internal Redirect Leads to Use-After-Free",
+    "category": "PHP Security",
+    "tags": [
+      "PHP Security",
+      "PHP",
+      "Apache",
+      "CVE",
+      "Use-After-Free"
+    ],
+    "cover": "./images/manual/cve-2026-151113/cover.jpg",
+    "generatedCover": "./images/manual/cve-2026-151113/cover.jpg",
+    "sourceUrl": "https://github.com/everythingBlackkk/CVE-2026-151113-POC"
+  },
+  {
     "file": "web-security-nemesiis-cve-2026-142748-analysis.md",
     "slug": "web-security-nemesiis-cve-2026-142748-analysis",
     "title": "My Analysis of NemesIIS (CVE-2026-142748): IIS & ASP.NET RCE Chain",

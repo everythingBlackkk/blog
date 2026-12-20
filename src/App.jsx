@@ -24,6 +24,7 @@ const categoryList = [...new Set(articles.map((article) => article.category))];
 const categorySlug = (category) => category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const categoryFromSlug = (slug) => categoryList.find((category) => categorySlug(category) === slug);
 const homeArticles = [
+  ...articles.filter((article) => article.slug === 'php-security-cve-2026-151113-apache-uaf'),
   ...articles.filter((article) => article.slug === 'web-security-nemesiis-cve-2026-142748-analysis'),
   ...articles.filter((article) => article.slug === 'ctf-mulmusic-lumma-stealer'),
   ...articles.filter((article) => article.slug === 'mobile-security-no-escape'),
