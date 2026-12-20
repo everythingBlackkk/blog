@@ -11,8 +11,8 @@
       "Use-After-Free"
     ],
     "excerpt": "CVE-2026-151113 is a memory management vulnerability affecting PHP when running as an Apache module (mod_php), where an internal redirect triggers Use-After-Free.",
-    "readingTime": 4,
-    "wordCount": 827,
+    "readingTime": 5,
+    "wordCount": 887,
     "cover": "./images/manual/cve-2026-151113/cover.jpg",
     "generatedCover": "./images/manual/cve-2026-151113/cover.jpg",
     "sourceUrl": "https://github.com/everythingBlackkk/CVE-2026-151113-POC"
