@@ -155,7 +155,7 @@ function plainText(markdown) {
     .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/[#>*_`~|{}\[\]\\]/g, ' ')
-    .replace(/&(?:#x?[0-9a-f]+|\w+);/gi, ' ')
+    .replace(/&\s*(?:#x?[0-9a-f]+|x[0-9a-f]+|\w+);/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }

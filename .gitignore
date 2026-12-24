@@ -2,3 +2,7 @@ node_modules/
 dist/
 .DS_Store
 *.log
+public/images/opt/
+public/search-index.json
+src/generated-article-images.json
+

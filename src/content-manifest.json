@@ -161,7 +161,7 @@
       "Web",
       "CVE"
     ],
-    "excerpt": "Password Reset Link Poisoning Lead to Admin Account Take over with 1-click& x20; in statamic CMS Version 6.7.0 The vulnerability was discovered by someone, then it was fixed, and then I…",
+    "excerpt": "Password Reset Link Poisoning Lead to Admin Account Takeover with 1-click in Statamic CMS Version 6.7.0. The vulnerability was discovered by someone, then it was fixed, and then I…",
     "readingTime": 4,
     "wordCount": 696,
     "cover": "./images/articles/my-cve-cve-2026-27593-critical/01.png",
@@ -508,7 +508,7 @@
       "Cryptography",
       "CTF"
     ],
-    "excerpt": "Challenge ( 1 ) Veiled Secret& x20; At the beginning, there were three challenges in cryptography. The first challenge was called Veiled Secret , and it was an easy challenge worth 100…",
+    "excerpt": "Challenge (1) Veiled Secret — At the beginning, there were three challenges in cryptography. The first challenge was called Veiled Secret, and it was an easy challenge worth 100…",
     "readingTime": 4,
     "wordCount": 637,
     "cover": "./images/articles/ctf-eycc-2025-cryptography/01.png",
@@ -699,7 +699,7 @@
       "Offensive Security",
       "Web"
     ],
-    "excerpt": "only Run In Windows & x20; 1 - Google",
+    "excerpt": "Only runs on Windows — 1 - Google",
     "readingTime": 2,
     "wordCount": 10,
     "cover": "./images/covers/python-tools-integrations-4.svg",
@@ -713,7 +713,7 @@
     "tags": [
       "Offensive Security"
     ],
-    "excerpt": "1 - Attacker Side :)& x20; 2 - Victim Side :)&",
+    "excerpt": "1 - Attacker Side · 2 - Victim Side",
     "readingTime": 2,
     "wordCount": 12,
     "cover": "./images/covers/python-tools-integrations-5.svg",

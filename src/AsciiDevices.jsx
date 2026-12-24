@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import AsciiConnections from './AsciiConnections';
+import './ascii.css';
 
 const DEVICES = [
   { id: 'terminal', name: 'Desktop computer', x: 0.015, y: 0.3, mobileX: 0.02, mobileY: 0.02, art: String.raw`

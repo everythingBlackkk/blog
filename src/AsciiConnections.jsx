@@ -40,7 +40,7 @@ export default function AsciiConnections({ elements, positions, redrawRef }) {
       segment({ x: to.x, y: ground }, to, '|');
       paths.push(points);
     }
-    ctx.fillStyle = 'rgba(105, 163, 132, .22)';
+    ctx.fillStyle = 'rgba(170, 170, 170, .18)';
     ink.forEach(({ x, y, glyph }) => {
       const px = x * cell;
       const py = y * line;
@@ -53,7 +53,7 @@ export default function AsciiConnections({ elements, positions, redrawRef }) {
         const px = point.x * cell;
         const py = point.y * line;
         if (px >= 0 && px <= width && !hiddenByDevice(px, py)) {
-          ctx.fillStyle = `rgba(151, 226, 184, ${.65 - trail * .2})`;
+          ctx.fillStyle = `rgba(225, 225, 225, ${.58 - trail * .18})`;
           ctx.fillText(trail === 0 ? 'o' : '.', px, py);
         }
       }
